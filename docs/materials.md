@@ -1,6 +1,16 @@
 # Material catalog
 
-All presets contain editable color, pattern scale, roughness and micro-surface nodes.
+Choose a family by the surface you want to describe. Every preset keeps color, pattern scale, direction, roughness and micro-surface controls editable.
+
+| Family | Useful for | Start here |
+| --- | --- | --- |
+| Walnut | Stocks, fore-ends and decorative wood panels | Oiled for a warm finish; Chocolate for a deeper tone |
+| Blued Steel | Dark housings, trim and exterior moving covers | Satin for broad highlights; Graphite for a quieter finish |
+| Engraving Metal | Bright fittings, badges and engraved panels | Antique Silver or Old Brass |
+| Leather | Cuffs, pads, wraps and sewn furniture | Saddle for warm brown; Oxblood for red-brown |
+| Field Paint | Painted housings and capture-tool bodies | Dune or Olive; Rescue Orange for a visual accent |
+
+In Blender, choose **File → Append**, select the bundled library, open **Material** and append the desired preset. Adjust the named Shader Editor nodes on your model before baking image textures for the game asset.
 
 ![Material swatches in catalog order](images/materials.png)
 
@@ -78,3 +88,5 @@ All presets contain editable color, pattern scale, roughness and micro-surface n
 | Deep Teal | 0.54 | 0.06 |
 | Clay | 0.62 | 0.06 |
 | Charcoal | 0.65 | 0.06 |
+
+[First review walkthrough](getting-started.md) · [Back to PropForge](../README.md)

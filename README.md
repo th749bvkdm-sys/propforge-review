@@ -1,56 +1,98 @@
-# PropForge Review
+<p align="center">
+  <img src="docs/images/cover.png" alt="PropForge Review — Blender game art toolkit" width="100%">
+</p>
 
-Build cleaner fictional weapon props for Roblox. PropForge Review gives Codex and Claude Code a common Blender workflow, an editable library of 50 materials, and a mesh audit you can run locally.
+<p align="center"><strong>Shape the prop. Refine the surface. Review the movement.</strong></p>
+<p align="center">An open-source Blender workflow for Roblox creators, with Codex and Claude Code.</p>
+<p align="center">
+  <a href="#start-building">Get started</a> ·
+  <a href="docs/materials.md">50 materials</a> ·
+  <a href="docs/gallery.md">View the gallery</a> ·
+  <a href="docs/case-study.md">Inspect a measured review</a> ·
+  <a href="https://github.com/th749bvkdm-sys/propforge-review/releases/latest">Download</a>
+</p>
 
-**Founder** [@th749bvkdm-sys](https://github.com/th749bvkdm-sys)
+## From material preview to finished presentation
 
-## Before and after
+The founder's net-launcher game prop gains worn field paint, rope detail, readable markings, and distinct metal and rubber surfaces. The supplied sheets show different views and lighting. The finished sheet also includes three net animation poses.
 
-The founder's net-launcher game prop progresses from a clean material preview to a textured presentation with worn field paint, readable markings, rope detail and distinct metal and rubber surfaces. The supplied sheets show different views and lighting. The finished sheet also shows the net at three animation positions.
+**Before · Material preview**
 
-| Before — material preview | After — textured presentation |
-| --- | --- |
-| ![Net-launcher material preview with side views and close-ups](docs/images/net-before.jpg) | ![Textured net launcher with weathered paint and three net animation poses](docs/images/net-after.jpg) |
+[![Net launcher before texturing, with profile and assembly details](docs/images/net-before.jpg)](docs/images/net-before.jpg)
 
-Open the [before sheet](docs/images/net-before.jpg) and [after sheet](docs/images/net-after.jpg) at full size to inspect the details.
+**After · Textured presentation**
 
-## Founder showcase
+[![Net launcher with weathered surfaces, rope detail and animation poses](docs/images/net-after.jpg)](docs/images/net-after.jpg)
 
-These supplied game-art renders illustrate the project's material and presentation targets.
+[Explore the full gallery →](docs/gallery.md)
 
-| Pump-action game prop | Scoped game prop |
-| --- | --- |
-| ![Black pump-action prop with ribbed wood and shell holder close-ups](docs/images/pump-showcase.jpg) | ![Scoped walnut game prop with receiver and stock close-ups](docs/images/scoped-showcase.jpg) |
+## A practical artist's toolkit
 
-The [reproducible mesh-audit case study](docs/case-study.md) includes its own [before report](docs/before.json) and [after report](docs/after.json). Those measurements apply to the generated cover demonstration.
+| Create | Review | Deliver |
+| --- | --- | --- |
+| 50 editable materials across five surface families. Exterior modeling helpers for profiles, bevels, trim and live recesses. | Named mesh-pair findings with sampled frames. A visual rubric for silhouette, seams, edge highlights and material readability. | Matched studio renders, an editable Blender library and selected-mesh FBX export. |
 
-## Install
+The assistant explains each finding and proposes an edit for review. The Blender scripts provide evidence you can inspect alongside the images.
 
-Requires Python 3.10+ and Blender. The tested environment is Windows with Blender 5.3. Set `BLENDER_PATH` if Blender is not on your PATH. The assistant host provides AI critique. Geometry checks and material generation run locally.
+## Start building
 
-```powershell
+Requires **Python 3.10+** and **Blender**. Verified on Windows with Blender 5.3. Set the environment variable BLENDER_PATH to the Blender executable if needed.
+
+Clone the repository and choose the installer for your assistant.
+
+~~~powershell
 git clone https://github.com/th749bvkdm-sys/propforge-review.git
 cd propforge-review
+~~~
+
+<details open>
+<summary><strong>Install for Codex</strong></summary>
+
+~~~powershell
 python install.py codex --project C:/path/to/your/project
+~~~
+
+</details>
+
+<details>
+<summary><strong>Install for Claude Code</strong></summary>
+
+~~~powershell
 python install.py claude --project C:/path/to/your/project
-```
+~~~
 
-Open that project in your chosen host and mention `propforge-review` when requesting an exterior prop review. The installed copy includes the Blender scripts and material library. When working from the cloned repository, use these commands.
+</details>
 
-```powershell
-python propforge.py demo --output scratch/demo
-python propforge.py audit scratch/demo/before.blend --config scratch/demo/audit.json --report scratch/before.json
-python propforge.py audit scratch/demo/after.blend --config scratch/demo/audit.json --report scratch/after.json
-```
+Open the destination project in your assistant. Try this prompt.
 
-The first audit exits with code 2 when it detects the staged flaw. Inspect the reports to see which frames and mesh pairs were checked. A sampled pass covers the checked frames, and Roblox Studio import needs its own check.
+> Use propforge-review to inspect my fictional Roblox prop. Review the silhouette, surface definition and exterior joints. Check the named moving pieces at the specified frames, explain every finding and propose fixes. Keep the baseline for comparison.
 
-## Materials
+[Follow the first-review walkthrough →](docs/getting-started.md)
 
-[Browse the 50 presets](docs/materials.md) across walnut, blued steel, engraving metals, leather and field paint. The [Blender library](propforge-review/assets/propforge-materials.blend) contains editable node graphs marked as assets. To add a material to an existing file, use **File → Append → Material** in Blender.
+## Materials with an editable source
 
-Use the [command guide](propforge-review/references/commands.md) for renders and FBX export, the [modeling guide](propforge-review/references/modeling.md) for exterior details, and the [review rubric](propforge-review/references/review.md) for material and movement feedback.
+![Fifty material swatches, arranged by family](docs/images/materials.png)
 
-## License
+**Walnut · Blued steel · Engraving metal · Leather · Field paint**
 
-Code and documentation are MIT. Original demonstration images and generated material assets are CC BY 4.0. The four founder-supplied portfolio images are displayed with authorization and excluded from the reusable asset license. See [asset credits](ASSETS.md).
+Every preset exposes material colors, pattern direction, scale, roughness and micro-surface controls. Append a material from the bundled Blender library, adjust it on your model, and preserve the editable source when you bake game textures.
+
+[Browse every preset](docs/materials.md) · [Download the Blender library](propforge-review/assets/propforge-materials.blend)
+
+## Evidence beside the artwork
+
+The reproducible cover demonstration detected mesh overlap at frames **6, 12 and 18**. After reseating the adjacent mount, the revised file passed the five sampled frames under its recorded cover-to-body contact exception.
+
+[Read the case study](docs/case-study.md) · [Before report](docs/before.json) · [After report](docs/after.json)
+
+A sampled result covers its listed frames. Triangle-surface checks can flag touching faces and can miss full containment. Visual judgment and Roblox Studio import need their own review.
+
+## Project notes
+
+**Founded by MAHER NAIF** · [@th749bvkdm-sys](https://github.com/th749bvkdm-sys)
+
+The library, skill instructions and local tools are available for modification and contribution. When reporting a problem, include the Blender version, command, relevant mesh names and sampled frames so the maintainer can reproduce it.
+
+[Command guide](propforge-review/references/commands.md) · [Modeling guide](propforge-review/references/modeling.md) · [Review rubric](propforge-review/references/review.md) · [Contributing](CONTRIBUTING.md)
+
+Code and documentation use the [MIT License](LICENSE). Generated original material assets use CC BY 4.0. Founder-supplied portfolio images have their own display permission. [Asset credits](ASSETS.md)
