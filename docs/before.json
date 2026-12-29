@@ -1,0 +1,62 @@
+{
+  "status": "issues",
+  "sampled_frames": [
+    1,
+    6,
+    12,
+    18,
+    24
+  ],
+  "objects": [
+    "Body",
+    "Accent",
+    "MovingCover",
+    "Mount"
+  ],
+  "moving": [
+    "MovingCover"
+  ],
+  "exceptions": [
+    {
+      "pair": [
+        "Body",
+        "MovingCover"
+      ],
+      "reason": "Exterior cover seats against its body.",
+      "frames": [
+        1,
+        6,
+        12,
+        18,
+        24
+      ]
+    }
+  ],
+  "max_triangles": 18000,
+  "triangles_by_frame": {
+    "1": 2228,
+    "6": 2228,
+    "12": 2228,
+    "18": 2228,
+    "24": 2228
+  },
+  "findings": [
+    {
+      "code": "mesh_overlap",
+      "objects": [
+        "Mount",
+        "MovingCover"
+      ],
+      "frames": [
+        6,
+        12,
+        18
+      ]
+    }
+  ],
+  "limitations": [
+    "Samples only the listed frames.",
+    "Triangle overlap can flag touching surfaces and can miss full containment.",
+    "Visual quality and Roblox import require separate review."
+  ]
+}
