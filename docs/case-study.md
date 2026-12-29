@@ -6,4 +6,4 @@
 
 **Verification.** Frame 12 shows a visible gap after the edit. The revised audit sampled frames 1, 6, 12, 18 and 24 without findings under its documented cover-to-body exception. The underlying check reports triangle surface overlaps and does not certify other animation frames or Roblox Studio import.
 
-Run the same audit with the [command guide](../propforge-review/references/commands.md). The screenshot material comes from the open library. The two WeaponsV2 showcases on the front page provide additional art direction references.
+Run the same audit with the [command guide](../propforge-review/references/commands.md). The screenshot material comes from the open library. The founder-supplied net-launcher comparison and game-prop showcases on the front page provide additional art direction references.

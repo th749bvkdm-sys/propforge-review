@@ -6,21 +6,23 @@ Build cleaner fictional weapon props for Roblox. PropForge Review gives Codex an
 
 ## Before and after
 
-Both renders use the same camera, frame, and light setup. In the first pass the moving exterior cover crosses an adjacent mounting block. In the second pass the block is reseated outside the sampled travel path.
+The founder's net-launcher game prop progresses from a clean material preview to a textured presentation with worn field paint, readable markings, rope detail and distinct metal and rubber surfaces. The supplied sheets show different views and lighting. The finished sheet also shows the net at three animation positions.
 
-| Before | After |
+| Before — material preview | After — textured presentation |
 | --- | --- |
-| ![Exterior cover intersecting its adjacent mount](docs/images/before.png) | ![Exterior cover clear of its adjacent mount](docs/images/after.png) |
+| ![Net-launcher material preview with side views and close-ups](docs/images/net-before.jpg) | ![Textured net launcher with weathered paint and three net animation poses](docs/images/net-after.jpg) |
 
-Read the [case study](docs/case-study.md), [before report](docs/before.json) and [after report](docs/after.json). Use the render to see the joint and the reports to check coverage.
+Open the [before sheet](docs/images/net-before.jpg) and [after sheet](docs/images/net-after.jpg) at full size to inspect the details.
 
 ## Founder showcase
 
-This project grew out of the WeaponsV2 game-art workflow. These portfolio renders show its material and presentation targets. The reproducible audit above is a separate release example.
+These supplied game-art renders illustrate the project's material and presentation targets.
 
-| WeaponsV2 profile | WeaponsV2 detail |
+| Pump-action game prop | Scoped game prop |
 | --- | --- |
-| ![Scoped game prop from the founder's source project](docs/images/weapons-v2-profile.png) | ![Wood, metal and optic detail from WeaponsV2](docs/images/weapons-v2-detail.png) |
+| ![Black pump-action prop with ribbed wood and shell holder close-ups](docs/images/pump-showcase.jpg) | ![Scoped walnut game prop with receiver and stock close-ups](docs/images/scoped-showcase.jpg) |
+
+The [reproducible mesh-audit case study](docs/case-study.md) includes its own [before report](docs/before.json) and [after report](docs/after.json). Those measurements apply to the generated cover demonstration.
 
 ## Install
 
@@ -51,4 +53,4 @@ Use the [command guide](propforge-review/references/commands.md) for renders and
 
 ## License
 
-Code and documentation are MIT. Original demonstration images and generated material assets are CC BY 4.0. The two WeaponsV2 portfolio images are shown with the founder's authorization and excluded from the asset license. See [asset credits](ASSETS.md).
+Code and documentation are MIT. Original demonstration images and generated material assets are CC BY 4.0. The four founder-supplied portfolio images are displayed with authorization and excluded from the reusable asset license. See [asset credits](ASSETS.md).
