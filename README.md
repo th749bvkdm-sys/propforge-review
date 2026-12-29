@@ -24,7 +24,9 @@ The founder's net-launcher game prop gains worn field paint, rope detail, readab
 
 [![Net launcher with weathered surfaces, rope detail and animation poses](docs/images/net-after.jpg)](docs/images/net-after.jpg)
 
-[Explore the full gallery →](docs/gallery.md)
+[Explore all 12 sheets →](docs/gallery.md)
+
+Three before-and-after studies, an engraved brass lever-action prop, two elephant-prop finish variants, motion sheets and a scoped-air preview. Each study is grouped by prop and stage.
 
 ## A practical artist's toolkit
 
